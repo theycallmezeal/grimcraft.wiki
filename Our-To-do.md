@@ -8,7 +8,7 @@ BIG THINGS:
 
 BLOCKS:
 * Grimwood Log [X]
-* Grimwood Leaves [X]
+* Grimwood Leaves []
 * Grimwood Planks [X]
 * Grimwood Slab [X]
 * Grimwood Stairs [X]
@@ -21,7 +21,7 @@ BLOCKS:
 * Sulfur Ore [X]
 * Soulsand Glass []
 * Soulsand Glass Pane []
-* Barley Plant []
+* Barley Plant [X]
 * Beetroot Plant []
 * Strawberry Bush []
 * Chili Pepper Bush []
