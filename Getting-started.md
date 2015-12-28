@@ -24,6 +24,8 @@ Brimstone can also be used as a substitute for the blaze powder in fire charges 
 
 Peat is a material created by hoeing soul sand. It is suitable for farming, unlike soul sand, and all new Grimcraft crops must be planted on it. Additionally, peat falls like sand and gravel.
 
+Wither bonemeal is a material essential for farming in the nether. It can corrupt overworld plants into new nether crops; it also functions as fertilizer for grimwood trees, barley, netherroot, ghast peppers, and vulpiberries.
+
 Nether lanterns are an aesthetic block. They can be crafted by surrounding a piece of brimstone with brown stained glass. They give off bright light and are also transparent like glass.
 
 ## Tools
@@ -79,3 +81,4 @@ The glowstone grower makes glowstone a renewable material. Place it in an open a
 * Soul sand can be smelted into brown stained glass.
 * Ghasts, blazes, magma cubes, zombie pigmen, and wither skeletons drop brimstone.
 * Lava pushes around mobs like water does.
+* Withers drop wither bones instead of coal and regular bones.
