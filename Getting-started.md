@@ -28,7 +28,9 @@ Peat is a material created by hoeing soul sand. It is suitable for farming, unli
 
 Wither bonemeal is a material essential for farming in the nether. It can corrupt overworld plants into new nether crops; it also functions as fertilizer for grimwood trees, barley, netherroot, ghast peppers, and vulpiberries.
 
-Nether lanterns are an aesthetic block. They can be crafted by surrounding a piece of brimstone with brown stained glass. They give off bright light and are also transparent like glass.
+Soul sand can be smelted into soul sand glass.
+
+Nether lanterns are another aesthetic block. They can be crafted by surrounding a piece of brimstone with soul sand glass. They give off bright light and are also transparent like glass.
 
 ## Tools
 
@@ -103,8 +105,7 @@ Craft it like this:
 
 ## Changes to Vanilla Mechanics
 
-* Cave spiders now spawn.
-* Soul sand can be smelted into brown stained glass.
+* Cave spiders and endermen now spawn in the nether.
 * Ghasts, blazes, magma cubes, zombie pigmen, and wither skeletons drop brimstone.
 * Lava pushes around mobs like water does.
 * Withers drop wither bones instead of coal and regular bones.
