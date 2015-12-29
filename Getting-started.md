@@ -2,6 +2,8 @@
 
 ## About
 
+![Grimcraft blocks and items](http://i.imgur.com/Joh1yGG.png)
+
 Welcome to Grimcraft! Grimcraft is a mod designed to enhance the nether experience, creating a more fleshed-out and fulfilling gameplay keeping close to the vanilla style.
 
 We hope you enjoy it!
@@ -34,8 +36,8 @@ The following tool tiers are present. These are crafted in the usual manner, exc
 
 * Grimwood
 * Netherrack
-* Nether gold
 * Nether quartz
+* Nether gold
 
 ## Plants
 
@@ -73,9 +75,31 @@ If a phoenix dies to fire or lava, it will explode. Beware!
 
 The nether lair is a small generated structure made of nether brick. Inside, you will find nether wart crops growing, as well as a chest dimly illuminated by redstone torches. The chest contains loot, but be careful opening it...
 
+The following loot may appear:
+
+* Wither bones
+* Wither bonemeal
+* Bread
+* Barley
+* Brimstone
+* String
+* Buckets
+* Golden apples
+* Ghast peppers
+* Vulpiberries
+* Records *11* and *wait*
+* Name tags
+
 ## Glowstone grower
 
 The glowstone grower makes glowstone a renewable material. Place it in an open area and seed it by surrounding it with a few pieces of glowstone. When surrounded by glowstone, the grower will generate more glowstone up to 5 blocks away from it; the more glowstone is in its radius, the faster it will generate more.
+
+Craft it like this:
+
+| grimwood planks | lava bucket | grimwood planks |
+| --- | --- | --- |
+| **grimwood planks** | **brimstone block** | **grimwood planks** |
+| glowstone** | glowstone** | glowstone** |
 
 ## Changes to Vanilla Mechanics
 
