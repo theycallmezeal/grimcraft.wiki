@@ -16,7 +16,7 @@ The following ores are added:
 
 Fossilstone is an ore that simply drops bones when dropped, the remnants of creatures that spawned ages ago.
 
-Brimstone is primarily a very long-lasting fuel; however, when you remove your goods from a furnace with brimstone in it, you run a risk of being poisoned for a short time. Beware!
+Brimstone is primarily a very long-lasting fuel; however, when you remove your goods from a furnace with brimstone in it, you run a risk of being poisoned for a short time on normal (20% chance) and hard (40% chance) difficulties. Beware!
 
 Brimstone can also be used as a substitute for the blaze powder in fire charges or the gunpowder in TNT. When crafted in a 3x3 square, it can be turned into brimstone blocks for storage or aesthetic purposes.
 
@@ -58,6 +58,8 @@ Netherroot can be crafted into netherroot soup in a shapeless recipe with one ne
 Ghast peppers and vulpiberries grow on bushes. To generate these bushes, plant a dead bush on peat and right-click with wither bonemeal. If the peat block is surrounded with lava, the bush will turn into a ghast pepper bush; otherwise, it will become a vulpiberry bush.
 
 Peppers and berries will appear on these bushes; to harvest them, right-click and they will drop three fruit each time.
+
+Vulpiberries are suitable for a light snack; they don't restore very many hunger or saturation points. Ghast peppers give you a lot of saturation points, but they may prove to be too fiery: on normal difficulty, you have a 5% chance and on hard difficulty, a 10% chance of being set on fire. Beware!
 
 ## Mobs
 
