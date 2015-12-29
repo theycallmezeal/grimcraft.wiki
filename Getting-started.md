@@ -99,7 +99,7 @@ Craft it like this:
 | grimwood planks | lava bucket | grimwood planks |
 | --- | --- | --- |
 | **grimwood planks** | **brimstone block** | **grimwood planks** |
-| glowstone** | glowstone** | glowstone** |
+| **glowstone** | **glowstone** | **glowstone** |
 
 ## Changes to Vanilla Mechanics
 
