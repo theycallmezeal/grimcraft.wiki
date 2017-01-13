@@ -4,9 +4,7 @@
 
 ![Grimcraft blocks and items](http://i.imgur.com/Joh1yGG.png)
 
-Welcome to Grimcraft! Grimcraft is a mod designed to enhance the nether experience, creating a more fleshed-out and fulfilling gameplay keeping close to the vanilla style.
-
-We hope you enjoy it!
+Grimcraft is a mod designed to add new features to nether gameplay that parallel overworld features, keeping close to the vanilla style.
 
 ## Materials
 
@@ -26,7 +24,7 @@ Brimstone can also be used as a substitute for the blaze powder in fire charges 
 
 Peat is a material created by hoeing soul sand. It is suitable for farming, unlike soul sand, and all new Grimcraft crops must be planted on it. Additionally, peat falls like sand and gravel.
 
-Wither bonemeal is a material essential for farming in the nether. It can corrupt overworld plants into new nether crops; it also functions as fertilizer for grimwood trees, barley, netherroot, ghast peppers, and vulpiberries.
+Wither bonemeal is a material essential for farming in the nether. It can corrupt overworld plants into new nether crops in a crafting table; it also functions as fertilizer for grimwood trees, barley, netherroot, ghast peppers, and vulpiberries.
 
 Soul sand can be smelted into soul sand glass.
 
@@ -49,13 +47,13 @@ Grimwood trees can be grown from nether wart. To grow into a tree, a nether wart
 
 Grimwood trees consist of a single column of grimwood logs 3-6 blocks high.
 
-Grimwood logs can be crafted into planks, sticks, slabs, stairs, and fences, following the usual convention.
+Grimwood logs can be crafted into planks, sticks, slabs, stairs, and fences, following the usual recipes.
 
 ### Foods
 
 Barley is a crop similar to wheat. Craft it by combining it with wither bonemeal. It must be planted on peat. Once grown, it drops barley and barley seeds. It can also be crafted into bread, just like wheat.
 
-Netherroot is a root vegetable similar to potatoes and carrots. Craft it by combining a potato, poisonous potato, or carrot with wither bonemeal. Netherroot must be planted in peat, but otherwise grows like potatoes and carrots and drops 1-4 netherroot when fully grown and harvested.
+Netherroot is a root vegetable similar to potatoes and carrots. Craft it by combining a potato, poisonous potato, carrot, or beetroot with wither bonemeal. Netherroot must be planted in peat, but otherwise grows like potatoes and carrots and drops 1-4 netherroot when fully grown and harvested.
 
 Netherroot can be crafted into netherroot soup in a shapeless recipe with one netherroot, one barley, and one bowl.
 
