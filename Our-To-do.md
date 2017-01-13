@@ -1,32 +1,25 @@
-Welcome to the Grimcraft todo list!
-
-NETHER TODO
-
 BIG THINGS:
-* Grimwood Trees
-* Generated structure?
+* Grimwood Trees [X]
+* Generated structure [X]
 
 BLOCKS:
 * Grimwood Log [X]
-* Grimwood Leaves []
 * Grimwood Planks [X]
 * Grimwood Slab [X]
 * Grimwood Stairs [X]
 * Grimwood Fence [X]
+* Grimwood Door [X]
 * Fossilstone Ore [X]
 * Nether Coal Ore [X]
 * Nether Gold Ore [X]
 * Nether Redstone Ore [X]
 * Peat [X]
 * Sulfur Ore [X]
-* Soulsand Glass []
-* Soulsand Glass Pane []
 * Barley Plant [X]
-* Beetroot Plant []
-* Strawberry Bush []
-* Chili Pepper Bush []
-* Nether Lantern []
-* Lava Lamp []
+* Netherroot Plant [X]
+* Vulpiberry Bush [X]
+* Ghast Pepper Bush [X]
+* Nether Lantern [X]
 
 
 ITEMS:
@@ -36,30 +29,30 @@ ITEMS:
 * Nether Gold Tools [X]
 * Nether Quartz Tools [X]
 * Wither Bone [X]
-* Wither Bonemeal []
-* Sulfur []
+* Wither Bonemeal [X]
+* Brimstone [X]
 * Barley [X]
 * Barley Seeds [X]
-* Beetroot [X]
-* Strawberry []
-* Chili Pepper []
-* Phoenix Egg []
+* Netherroot [X]
+* Vulpiberry []
+* Ghast Pepper [X]
+* Phoenix Egg [X]
 
 MOBS:
 
-Boar []
-* Texture + model []
-* Attracted to barley []
-* Aggressive when provoked []
-* Drop pork []
+Boar [X]
+* Texture + model [X]
+* Attracted to barley [?]
+* Aggressive when provoked [?]
+* Drop pork [X]
 
-Phoenix []
+Phoenix [X]
 * Texture + model []
-* Attracted to nether wart and chili peppers []
-* Aggressive when provoked []
-* Drop chicken []
-* Lay phoenix eggs []
-* Run around when given chili peppers []
+* Attracted to nether wart and chili peppers [?]
+* Aggressive when provoked [?]
+* Drop chicken [X]
+* Lay phoenix eggs [X]
+* Run around when given chili peppers [?]
 
 Foxes []
 * Texture + model []
@@ -71,10 +64,9 @@ Foxes []
 New boss?
 
 VANILLA CHANGES:
-* Glowstone regen []
-* Unnerfed mushrooms []
-* Lava spread []
-* Ghasts drop fire charges and sulfur []
-* Wither skeletons drop wither bones []
+* Glowstone regen [X]
+* Unnerfed mushrooms [?]
+* Ghasts drop fire charges and sulfur [X]
+* Wither skeletons drop wither bones [X]
 * Cave Spiders always drop at least one eye []
 * Endermen spawn []
