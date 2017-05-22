@@ -42,14 +42,12 @@ MOBS:
 
 Boar [X]
 * Texture + model [X]
-* Attracted to barley [VERIFY]
-* Aggressive when provoked [VERIFY]
+* Attracted to barley [X]
 * Drop pork [X]
 
 Phoenix [X]
 * Texture + model [X]
-* Attracted to nether wart and chili peppers [VERIFY]
-* Aggressive when provoked [VERIFY]
+* Attracted to nether wart and chili peppers [X]
 * Drop chicken [X]
 * Lay phoenix eggs [X]
 * Run around when given chili peppers [?]
