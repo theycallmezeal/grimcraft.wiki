@@ -67,28 +67,13 @@ Vulpiberries are suitable for a light snack; they don't restore very many hunger
 
 Boars are the nether analog to pigs. They have slightly darker skin, have tusks, moo like cows, and drop pork and leather. Boars are peaceful, friendly creatures. They can be lured and bred with barley.
 
-Phoenixes are the nether analog to chickens. They lay fiery phoenix eggs occasionally; to hatch them, right-click them on gravel (the closest thing Minecraft has to ashes) to spawn a new phoenix.
+Phoenixes are the nether analog to chickens. They lay fiery phoenix eggs occasionally; to hatch them, right-click them on gravel (the closest thing Minecraft has to ashes) to spawn a new phoenix. From years of disuse, their wings have evolved to be powerless; don't push them off high cliffs, because they cannot fly to protect themselves from fall damage.
 
 If a phoenix dies to fire or lava, it will explode. Beware!
 
 ## Nether Lair
 
-The nether lair is a small generated structure made of nether brick. Inside, you will find nether wart crops growing, as well as a chest dimly illuminated by redstone torches. The chest contains loot, but be careful opening it...
-
-The following loot may appear:
-
-* Wither bones
-* Wither bonemeal
-* Bread
-* Barley
-* Brimstone
-* String
-* Buckets
-* Golden apples
-* Ghast peppers
-* Vulpiberries
-* Records *11* and *wait*
-* Name tags
+The nether lair is a small generated structure made of nether brick. Inside, you will find nether wart crops growing, as well as a chest dimly illuminated by redstone torches. The chest contains the same loot as overworld dungeons, but be careful opening it...
 
 ## Glowstone grower
 
