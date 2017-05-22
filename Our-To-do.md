@@ -1,6 +1,6 @@
 BIG THINGS:
 * Grimwood Trees [X]
-* Generated structure [X]
+* Nether lair [X]
 
 BLOCKS:
 * Grimwood Log [X]
@@ -34,7 +34,7 @@ ITEMS:
 * Barley [X]
 * Barley Seeds [X]
 * Netherroot [X]
-* Vulpiberry []
+* Vulpiberry [X]
 * Ghast Pepper [X]
 * Phoenix Egg [X]
 
@@ -42,19 +42,19 @@ MOBS:
 
 Boar [X]
 * Texture + model [X]
-* Attracted to barley [?]
-* Aggressive when provoked [?]
+* Attracted to barley [VERIFY]
+* Aggressive when provoked [VERIFY]
 * Drop pork [X]
 
 Phoenix [X]
-* Texture + model []
-* Attracted to nether wart and chili peppers [?]
-* Aggressive when provoked [?]
+* Texture + model [X]
+* Attracted to nether wart and chili peppers [VERIFY]
+* Aggressive when provoked [VERIFY]
 * Drop chicken [X]
 * Lay phoenix eggs [X]
 * Run around when given chili peppers [?]
 
-Foxes []
+Foxes [?]
 * Texture + model []
 * Tamed when given wither bones []
 * Wolf behaviors []
@@ -65,8 +65,9 @@ New boss?
 
 VANILLA CHANGES:
 * Glowstone regen [X]
-* Unnerfed mushrooms [?]
 * Ghasts drop fire charges and sulfur [X]
 * Wither skeletons drop wither bones [X]
-* Cave Spiders always drop at least one eye []
+* Cave Spiders spawn [X]
 * Endermen spawn []
+* Mechanic to generate nether materials like iron and stone []
+* Config everything []
