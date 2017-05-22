@@ -21,7 +21,6 @@ BLOCKS:
 * Ghast Pepper Bush [X]
 * Nether Lantern [X]
 
-
 ITEMS:
 * Grimwood Stick [X]
 * Grimwood Tools [X]
@@ -66,6 +65,6 @@ VANILLA CHANGES:
 * Ghasts drop fire charges and sulfur [X]
 * Wither skeletons drop wither bones [X]
 * Cave Spiders spawn [X]
-* Endermen spawn []
+* Endermen spawn [X]
 * Mechanic to generate nether materials like iron and stone []
 * Config everything []
