@@ -63,6 +63,12 @@ Peppers and berries will appear on these bushes; to harvest them, right-click an
 
 Vulpiberries are suitable for a light snack; they don't restore very many hunger or saturation points. Ghast peppers give you a lot of saturation points, but they may prove to be too fiery: on normal difficulty, you have a 5% chance and on hard difficulty, a 10% chance of being set on fire. Beware!
 
+| Food            | Hunger points | Saturation points |
+|-----------------|---------------|-------------------|
+| Ghast pepper    | 2             | 10                |
+| Vulpiberry      | 1             | 2                 |
+| Netherroot stew | 6             | 7.2               |
+
 ## Mobs
 
 Boars are the nether analog to pigs. They have slightly darker skin, have tusks, moo like cows, and drop pork and leather. Boars are peaceful, friendly creatures. They can be lured and bred with barley.
