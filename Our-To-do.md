@@ -61,8 +61,6 @@ Foxes [?]
 * Aggressive when provoked []
 * Attack phoenixes untamed []
 
-New boss?
-
 VANILLA CHANGES:
 * Glowstone regen [X]
 * Ghasts drop fire charges and sulfur [X]
